@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IG Helper</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="nav-logo">IG Helper</div>
+
+      <!-- Botón hamburguesa -->
+      <div class="nav-toggle" id="nav-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+
+      <ul class="nav-list" id="nav-list">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link">Subjects</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="math.html">Mathematics</a></li>
+            <li class="dropdown-item"><a href="spanish.html">Spanish</a></li>
+            <li class="dropdown-item"><a href="english.html">English</a></li>
+            <li class="dropdown-item"><a href="geography.html">Geography</a></li>
+            <li class="dropdown-item"><a href="">History</a></li>
+            <li class="dropdown-item"><a href="">Combined Science</a></li>
+            <li class="dropdown-item"><a href="">Business</a></li>
+            <li class="dropdown-item"><a href="">Arts</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link">Resources</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="">Past Papers</a></li>
+            <li class="dropdown-item"><a href="">Summaries</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item">
+          <a href="#" class="nav-link">Tips</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="">Time Management</a></li>
+            <li class="dropdown-item"><a href="">Revision Methods</a></li>
+            <li class="dropdown-item"><a href="">Exam Strategies</a></li>
+            <li class="dropdown-item"><a href="">Common Mistakes</a></li>
+          </ul>
+        </li>
+
+        <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <div class="subheading">
+    <p>Your reliable one-stop guide for IGCSE success</p>
+  </div>
+
+  <section class="info">
+    <div class="infotext">
+      <p>Centralized, Reliable, Practical</p>
+      <ul>
+        <li>All resources in one trusted platform.</li>
+        <li>Clear subject-by-subject explanations tailored to IGCSE.</li>
+        <li>Direct access to past papers and model answers.</li>
+        <li>Practical tips from top-performing students and teachers.</li>
+      </ul>
+    </div>
+    <div class="infoimagediv">
+      <img class="infoimage" src="Images/Image1.jpeg" alt="Intro Image">
+    </div>
+  </section>
+  <section class="section">
+    <div class="sectiontext1">
+      <p>What you'll get:</p>
+      <ul>
+        <li>Complete study guides</li>
+        <li>Past papers & mark schemes</li>
+        <li>Study Tips & Strategies - from students who scored high grades.</li>
+        <li>Guides that understand you. made by students, for students</li>
+      </ul>
+    </div>
+    <div class="sectiontext2">
+      <p class="bigtext">Start your IGCSE journey with confidence</p>
+      <p class="smalltext">No more endless searching. Everything you need, in one place.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footerinfo">
+      <p class="footertitle">
+        Contact us
+      </p>
+      <p class="footertext">
+        Kebab's tech is a small, friendly business designed to make your life easier by organizing your ideas into a website.
+      </p>
+      <div class="icons">
+        <div class="iconbox"><a href=""><i class="fa-solid fa-envelope fa-2x"></i></a></div>
+        <div class="iconbox"><a href=""><i class="fa-brands fa-instagram fa-2x"></i></a></div>
+        <div class="iconbox"><a href=""><i class="fa-brands fa-whatsapp fa-2x"></i></a></div>
+        <div class="iconbox"><a href=""><i class="fa-brands fa-github fa-2x"></i></a></div>
+      </div>
+    </div>
+    <div class="footerboxes">
+      <div class="websitebox fbox">
+        <i class="fa-solid fa-globe fa-3x"></i>
+        <a href="">kebabstech.com</a>
+      </div>
+      <div class="mailbox fbox">
+        <i class="fa-solid fa-envelope fa-3x"></i>
+        <a href="">kebabtech@gmail.com</a>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- SCRIPT, no tocar -->
+  <script>
+    // Menú hamburguesa
+    const toggle = document.getElementById('nav-toggle');
+    const navList = document.getElementById('nav-list');
+
+    toggle.addEventListener('click', () => {
+      navList.classList.toggle('active');
+      toggle.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>

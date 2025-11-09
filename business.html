@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>IGCSE Business | IG Helper</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <nav class="nav">
+    <div class="nav-container">
+      <div class="nav-logo">IG Helper</div>
+      <div class="nav-toggle" id="nav-toggle">
+        <span></span><span></span><span></span>
+      </div>
+      <ul class="nav-list" id="nav-list">
+        <li class="nav-item"><a href="index.html" class="nav-link">Home</a></li>
+        <li class="nav-item"><a href="#" class="nav-link">Subjects</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="#">Mathematics</a></li>
+            <li class="dropdown-item"><a href="spanish.html">Spanish</a></li>
+            <li class="dropdown-item"><a href="english.html">English</a></li>
+            <li class="dropdown-item"><a href="geography.html">Geography</a></li>
+            <li class="dropdown-item"><a href="history.html">History</a></li>
+            <li class="dropdown-item"><a href="science.html">Combined Science</a></li>
+            <li class="dropdown-item"><a href="business.html">Business</a></li>
+            <li class="dropdown-item"><a href="arts.html">Arts</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="#" class="nav-link">Resources</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="#">Past Papers</a></li>
+            <li class="dropdown-item"><a href="#">Summaries</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="#" class="nav-link">Tips</a>
+          <ul class="dropdown">
+            <li class="dropdown-item"><a href="#">Time Management</a></li>
+            <li class="dropdown-item"><a href="#">Revision Methods</a></li>
+            <li class="dropdown-item"><a href="#">Exam Strategies</a></li>
+            <li class="dropdown-item"><a href="#">Common Mistakes</a></li>
+          </ul>
+        </li>
+        <li class="nav-item"><a href="#" class="nav-link">About Us</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <section class="subjecttitle">
+    <h1>Business Studies</h1>
+  </section>
+
+  <section class="subjectsection white">
+    <div class="subjectcontent">
+      <div class="subjecttext">
+        <h2>Overview</h2>
+        <p>IGCSE Business Studies introduces students to how businesses operate — from starting a company to marketing, production, and finance.</p>
+        <p>You’ll learn about motivation, management, and decision-making within real-world business contexts.</p>
+      </div>
+      <img src="images/businessjpg/Bus1.jpg" alt="Business Overview">
+    </div>
+  </section>
+
+  <section class="subjectsection blue">
+    <div class="subjectcontent reverse">
+      <img src="images/businessjpg/Bus2.jpg" alt="Exam Structure">
+      <div class="subjecttext">
+        <h2>Exam Structure</h2>
+        <ul>
+          <li><strong>Paper 1:</strong> Short-answer and structured questions covering core concepts.</li>
+          <li><strong>Paper 2:</strong> Case study analysis focusing on application and reasoning.</li>
+        </ul>
+        <p>Exams test not just knowledge but how well you can apply it to new business scenarios.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="subjectsection white">
+    <div class="subjectcontent">
+      <div class="subjecttext">
+        <h2>Tips for Success</h2>
+        <ul>
+          <li>Use real-life business examples to strengthen your answers.</li>
+          <li>Understand key definitions — they’re often 1–2 mark questions.</li>
+          <li>For case studies, structure answers clearly: Identify → Explain → Evaluate.</li>
+          <li>Stay updated on basic economic terms and market behavior.</li>
+        </ul>
+      </div>
+      <img src="images/businessjpg/Bus3.jpg" alt="Business Tips">
+    </div>
+  </section>
+
+  <footer>
+    <div class="footerinfo">
+      <p class="footertitle">Contact us</p>
+      <p class="footertext">Kebab's Tech is a small, friendly business designed to make your life easier by organizing your ideas into a website.</p>
+      <div class="icons">
+        <div class="iconbox"><a href="#"><i class="fa-solid fa-envelope fa-2x"></i></a></div>
+        <div class="iconbox"><a href="#"><i class="fa-brands fa-instagram fa-2x"></i></a></div>
+        <div class="iconbox"><a href="#"><i class="fa-brands fa-whatsapp fa-2x"></i></a></div>
+        <div class="iconbox"><a href="#"><i class="fa-brands fa-github fa-2x"></i></a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const toggle = document.getElementById('nav-toggle');
+    const navList = document.getElementById('nav-list');
+    toggle.addEventListener('click', () => {
+      navList.classList.toggle('active');
+      toggle.classList.toggle('active');
+    });
+  </script>
+</body>
+</html>
